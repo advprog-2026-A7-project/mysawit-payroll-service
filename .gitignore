@@ -39,3 +39,8 @@ out/
 ### Secrets ###
 *.pem
 .env
+
+### Logs / CI artifacts ###
+*.log
+deploy-log-*.txt
+latest-deploy-log.txt
